@@ -31,6 +31,7 @@ and detail cutouts.
 
 ## AI Image-To-Layers And Design Recovery
 
+- [SharkFoto Seedream 5.5](https://sharkfoto.com/ai/models/bytedance-seedream-5.5/) - Hosted, credit-based layer decomposition that exports separate transparent PNG images for recompositing in an editor.
 - [ImgToLayers](https://img2layers.org/) - Converts flat images into aligned
   transparent PNG/WebP layer packs with ZIP and raster PSD export.
 - [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) - Industry
